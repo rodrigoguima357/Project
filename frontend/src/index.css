@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Figtree:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 40% 98%;
+    --foreground: 222 47% 11%;
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+    --primary: 200 94% 86%;          /* sky-200 baby blue */
+    --primary-foreground: 200 80% 20%;
+    --secondary: 210 40% 96%;
+    --secondary-foreground: 222 47% 11%;
+    --muted: 210 40% 96%;
+    --muted-foreground: 215 16% 47%;
+    --accent: 199 89% 94%;            /* sky-100 */
+    --accent-foreground: 200 80% 20%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 199 89% 70%;
+    --radius: 1rem;
+  }
+}
+
+@layer base {
+  * { @apply border-border; }
+  html, body, #root { height: 100%; }
+  body {
+    margin: 0;
+    @apply bg-background text-foreground font-body antialiased;
+    background-image:
+      radial-gradient(at 100% 0%, hsla(199, 89%, 94%, 0.6) 0px, transparent 50%),
+      radial-gradient(at 0% 100%, hsla(199, 89%, 94%, 0.4) 0px, transparent 50%);
+    background-attachment: fixed;
+  }
+  h1, h2, h3, h4, h5 { @apply font-heading tracking-tight text-slate-900; }
+}
+
+@layer components {
+  .kalirr-logo {
+    @apply font-heading font-extrabold tracking-tight text-slate-900;
+    letter-spacing: -0.04em;
+  }
+  .kalirr-card {
+    @apply bg-white rounded-2xl border border-slate-100 shadow-soft;
+  }
+  .kalirr-btn-primary {
+    @apply inline-flex items-center justify-center gap-2 bg-sky-300 hover:bg-sky-400 text-sky-950 font-semibold rounded-full px-5 py-3 transition-all active:scale-[0.98] shadow-card;
+  }
+  .kalirr-btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 bg-white border border-slate-200 hover:border-sky-300 text-slate-800 font-medium rounded-full px-5 py-3 transition-all;
+  }
+  .kalirr-input {
+    @apply w-full bg-white border border-slate-200 rounded-xl px-4 py-3 text-slate-800 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-sky-200 focus:border-sky-300 transition-all;
+  }
+  .kalirr-chip {
+    @apply inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-sky-50 text-sky-800 text-xs font-semibold border border-sky-100;
+  }
+}
+
+[data-debug-wrapper="true"] { display: contents !important; }

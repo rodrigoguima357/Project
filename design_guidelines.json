@@ -1,0 +1,100 @@
+{
+  "project_name": "KALIRR",
+  "domain": "Price Comparison & Grocery Shopping",
+  "theme": "Light",
+  "archetype": "3 (Pastel & Soft) mixed with Modern Delivery App UI",
+  "design_philosophy": "Clean UI, minimalistic and modern. A baby blue primary color scheme that evokes trust, lightness, and ease of use. Using a hybrid mobile-first approach with soft shadows, rounded borders, and a premium but accessible appearance.",
+  "colors": {
+    "primary": {
+      "light": "#E0F2FE",
+      "main": "#bae6fd",
+      "dark": "#7DD3FC",
+      "tailwind": "sky-200 to sky-300"
+    },
+    "background": {
+      "main": "#F8FAFC",
+      "tailwind": "slate-50"
+    },
+    "surface": {
+      "main": "#FFFFFF",
+      "glass": "bg-white/80 backdrop-blur-xl",
+      "tailwind": "white"
+    },
+    "text": {
+      "heading": "#0F172A",
+      "body": "#334155",
+      "muted": "#94A3B8"
+    },
+    "accent": {
+      "success": "#10B981",
+      "warning": "#F59E0B",
+      "danger": "#EF4444"
+    }
+  },
+  "typography": {
+    "anti_default_rule": true,
+    "heading_font": "Outfit, sans-serif",
+    "body_font": "Figtree, sans-serif",
+    "logo_text": "KALIRR",
+    "scales": {
+      "h1": "text-4xl sm:text-5xl font-bold tracking-tight text-slate-900",
+      "h2": "text-2xl sm:text-3xl font-semibold tracking-tight text-slate-800",
+      "h3": "text-xl font-medium text-slate-800",
+      "body": "text-base text-slate-700 leading-relaxed",
+      "small": "text-sm text-slate-500",
+      "overline": "text-xs font-bold uppercase tracking-[0.2em] text-sky-600"
+    }
+  },
+  "spacing_and_layout": {
+    "strategy": "Generous Spacing (p-4 to p-8) mixed with dense 'Control Room' for price comparison tables.",
+    "mobile_first": true,
+    "container_max_width": "max-w-md mx-auto md:max-w-4xl lg:max-w-6xl",
+    "card_padding": "p-4 sm:p-6",
+    "border_radius": "rounded-2xl sm:rounded-3xl",
+    "grids": "Use 1 column for mobile lists, 2-3 columns for tablet/desktop grids."
+  },
+  "surfaces_and_components": {
+    "cards": "Neumorphism 'Clay & Crisp': bg-white shadow-sm sm:shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-slate-100 rounded-2xl.",
+    "buttons": {
+      "primary": "bg-sky-200 hover:bg-sky-300 text-sky-900 font-semibold rounded-full px-6 py-3 transition-all active:scale-95",
+      "secondary": "bg-white border-2 border-slate-100 hover:border-sky-200 text-slate-700 font-medium rounded-full px-6 py-3 transition-all",
+      "icon": "p-2 rounded-full hover:bg-slate-100 text-slate-600 transition-colors"
+    },
+    "inputs": "bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 focus:ring-2 focus:ring-sky-200 focus:border-sky-300 transition-all text-slate-800 placeholder:text-slate-400",
+    "header": "Sticky top-0 z-50 bg-white/80 backdrop-blur-xl border-b border-slate-100",
+    "bottom_nav": "Fixed bottom-0 w-full md:hidden bg-white border-t border-slate-100 pb-safe z-50 flex justify-around p-3 shadow-[0_-4px_20px_rgba(0,0,0,0.02)]"
+  },
+  "media_urls": {
+    "hero_background": {
+      "url": "https://images.unsplash.com/photo-1774977865004-784463b579e2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzd8MHwxfHNlYXJjaHwzfHxwZXJzb24lMjBzaG9wcGluZyUyMGdyb2Nlcmllc3xlbnwwfHx8fDE3Nzg1MzEwMDd8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Brightly lit supermarket aisle, used for hero section background with heavy white/sky-100 overlay."
+    },
+    "category_produce": {
+      "url": "https://images.unsplash.com/photo-1549248581-cf105cd081f8?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1NzZ8MHwxfHNlYXJjaHwxfHxmcmVzaCUyMHByb2R1Y2UlMjBtYXJrZXR8ZW58MHx8fHwxNzc4NTMxMDA3fDA&ixlib=rb-4.1.0&q=85",
+      "description": "Fresh carrots and apples, use for produce category thumbnail."
+    },
+    "category_fruits": {
+      "url": "https://images.pexels.com/photos/12265856/pexels-photo-12265856.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "description": "Vibrant fresh fruits at local market, use for fruits category thumbnail."
+    },
+    "shopping_cart_placeholder": {
+      "url": "https://images.unsplash.com/photo-1578295113955-a850c30678ce?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzd8MHwxfHNlYXJjaHwxfHxwZXJzb24lMjBzaG9wcGluZyUyMGdyb2Nlcmllc3xlbnwwfHx8fDE3Nzg1MzEwMDd8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Woman near shopping cart, good for 'empty cart' or 'lists' visual."
+    }
+  },
+  "motion_and_interactions": {
+    "hover": "Subtle -translate-y-[2px] and shadow-md on cards. Background color shifts for buttons.",
+    "page_transitions": "Fade in with slight upward motion (framer-motion).",
+    "lists": "Staggered fade-in for market lists and product search results."
+  },
+  "instructions_to_main_agent": [
+    "1. USE JAVASCRIPT (.js/.jsx) NOT TYPESCRIPT.",
+    "2. Add data-testid attributes to all interactive elements for testing.",
+    "3. Build a mobile-first UI with a bottom navigation bar for mobile sizes and a top nav for desktop.",
+    "4. Install and use lucide-react for icons.",
+    "5. Use Shadcn UI for standard components (Dialog, Input, Tabs) but customize heavily using the 'surfaces_and_components' styling to avoid the default Vercel look.",
+    "6. Key Features to Implement: Landing Home, Auth (Login/Signup/Forgot password), Geolocation mock for nearby markets, Price comparator view for products, Smart search, Favorites (products/markets), Shopping lists with checklist logic, PDF export (mocked or client-side generation), History view.",
+    "7. Strictly stick to the Pastel & Soft archetype. No neon or harsh colors.",
+    "8. Keep spacing generous. Avoid cluttering the UI. Use 'KALIRR' prominently as the brand name."
+  ]
+}

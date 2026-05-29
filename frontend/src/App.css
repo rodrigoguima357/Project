@@ -1,0 +1,2 @@
+/* App-level styles (kept minimal — most styling via Tailwind in components) */
+.App { min-height: 100vh; }
